@@ -26,7 +26,7 @@ Como este é um projeto puramente front-end, não é necessária nenhuma instala
 
 1.  Clone este repositório:
     ```bash
-    git clone [https://github.com/Fabricio-Queiroz/painel-cotacoes.git](https://github.com/Fabricio-Queiroz/painel-cotacoes.git)
+    git clone https://github.com/Fabricio-Queiroz/painel-cotacoes.git
     ```
 2.  Navegue até a pasta do projeto:
     ```bash
